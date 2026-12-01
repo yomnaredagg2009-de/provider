@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:provider/productmodel.dart';
 
+//edit in new brach
 class CustomProduct extends StatelessWidget {
   Productmodel product;
   CustomProduct({required this.product, super.key});
