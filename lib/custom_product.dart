@@ -1,0 +1,24 @@
+import 'package:flutter/material.dart';
+import 'package:provider/productmodel.dart';
+
+class CustomProduct extends StatelessWidget {
+  Productmodel product;
+  CustomProduct({required this.product, super.key});
+
+  //eyad
+
+  @override
+  Widget build(BuildContext context) {
+    return Card(
+      child: Column(
+        mainAxisAlignment: .center,
+        children: [
+          Icon(product.customIcon),
+          Text(product.productName),
+          Text("\$${product.price}"),
+          //  Consumer<>
+        ],
+      ),
+    );
+  }
+}
